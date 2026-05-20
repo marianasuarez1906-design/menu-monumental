@@ -1,0 +1,265 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap');
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0
+}
+
+body{
+  background:#0a0a0a;
+  font-family:'Barlow',sans-serif;
+}
+
+.menu-wrap{
+  background:#0d0d0d;
+  color:#f0f0f0;
+  min-height:100vh;
+  padding-bottom:3rem;
+}
+
+/* HEADER */
+
+.header{
+  background:#111;
+  padding:1.5rem 1rem 1.2rem;
+  text-align:center;
+  border-bottom:2px solid #c8a84b;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.logo-area{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+
+.logo-circle{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  border:2px solid #c8a84b;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  background:#1a1a1a;
+  box-shadow:0 0 10px rgba(200,168,75,.25);
+}
+
+.logo-circle span{
+  font-size:8px;
+  color:#c8a84b;
+  font-weight:700;
+  letter-spacing:1px;
+  line-height:1.2;
+  text-align:center;
+}
+
+.bar-title{
+  font-family:'Bebas Neue',cursive;
+  font-size:2.6rem;
+  color:#c8a84b;
+  letter-spacing:3px;
+  line-height:0.9;
+}
+
+.bar-title.small{
+  font-size:1.9rem;
+}
+
+.bar-sub{
+  font-size:0.75rem;
+  letter-spacing:3px;
+  color:#999;
+  margin-top:4px;
+}
+
+/* SEARCH */
+
+.search-wrap{
+  padding:1rem;
+  background:#111;
+}
+
+.search-container{
+  position:relative;
+}
+
+.search-icon{
+  position:absolute;
+  left:1rem;
+  top:50%;
+  transform:translateY(-50%);
+  color:#777;
+  font-size:18px;
+}
+
+.search-box{
+  width:100%;
+  background:#1a1a1a;
+  border:1px solid #333;
+  border-radius:12px;
+  padding:0.9rem 1rem 0.9rem 2.8rem;
+  color:#f0f0f0;
+  font-size:15px;
+  outline:none;
+}
+
+.search-box::placeholder{
+  color:#777;
+}
+
+/* CATEGORIES */
+
+.cats{
+  display:flex;
+  gap:8px;
+  padding:0 1rem 1rem;
+  overflow-x:auto;
+  scrollbar-width:none;
+  background:#111;
+}
+
+.cats::-webkit-scrollbar{
+  display:none;
+}
+
+.cat-btn{
+  flex-shrink:0;
+  padding:9px 15px;
+  border-radius:30px;
+  border:1px solid #333;
+  background:#1a1a1a;
+  color:#aaa;
+  font-size:13px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.25s;
+  white-space:nowrap;
+}
+
+.cat-btn.active{
+  background:#c8a84b;
+  border-color:#c8a84b;
+  color:#0d0d0d;
+}
+
+/* SECTIONS */
+
+.section{
+  padding:0 1rem;
+  margin-top:1.5rem;
+}
+
+.section-title{
+  font-family:'Bebas Neue',cursive;
+  font-size:1.7rem;
+  color:#c8a84b;
+  letter-spacing:2px;
+  margin-bottom:0.9rem;
+  padding-bottom:0.5rem;
+  border-bottom:1px solid #2a2a2a;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+/* ITEMS */
+
+.item{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:12px;
+  padding:13px 0;
+  border-bottom:1px solid #1f1f1f;
+}
+
+.item:last-child{
+  border-bottom:none;
+}
+
+.item-name{
+  font-size:16px;
+  font-weight:600;
+  color:#f1f1f1;
+}
+
+.item-desc{
+  font-size:12px;
+  color:#8d8d8d;
+  margin-top:4px;
+  line-height:1.4;
+}
+
+.item-price{
+  font-family:'Bebas Neue',cursive;
+  font-size:1.4rem;
+  color:#c8a84b;
+  letter-spacing:1px;
+  white-space:nowrap;
+}
+
+.price-pair{
+  text-align:right;
+}
+
+.price-small{
+  display:block;
+  font-size:10px;
+  color:#888;
+  margin-bottom:2px;
+}
+
+/* BADGES */
+
+.badge{
+  display:inline-block;
+  font-size:10px;
+  background:#c8a84b22;
+  color:#c8a84b;
+  border:1px solid #c8a84b55;
+  padding:2px 7px;
+  border-radius:20px;
+  margin-left:6px;
+  font-weight:700;
+  letter-spacing:0.5px;
+  vertical-align:middle;
+}
+
+/* EMPTY */
+
+.empty{
+  text-align:center;
+  color:#666;
+  padding:3rem 1rem;
+  font-size:14px;
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+  .item{
+    padding:14px 0;
+  }
+
+  .section-title{
+    font-size:1.8rem;
+  }
+
+  .item-name{
+    font-size:16px;
+  }
+
+  .item-price{
+    font-size:1.5rem;
+  }
+
+}
+</style>
